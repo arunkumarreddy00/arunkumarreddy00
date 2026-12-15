@@ -1,47 +1,80 @@
-# Hi, I'm Arun Kumar Reddy Seelam
+<div align="center">
 
-**Software Developer | AI/ML Enthusiast | Python, C & Java**
+# Arun Kumar Reddy Seelam
 
-I am a software developer focused on building practical applications, exploring intelligent systems, and improving my engineering fundamentals. I enjoy turning ideas into reliable, accessible products and continuously learning across software development and artificial intelligence.
+**Software Developer** · **AI/ML Enthusiast** · **Problem Solver**
 
-## About
+Building practical software, exploring intelligent systems, and turning ideas into reliable applications.
 
-- Developing web applications and responsive digital experiences
-- Learning AI/ML concepts and multi-agent application architectures
-- Strengthening problem-solving skills through Python, C, and Java
-- Interested in collaboration on useful, real-world software projects
+[![GitHub](https://img.shields.io/badge/GitHub-arunkumarreddy00-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arunkumarreddy00)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Portfolio-2F74C0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/arunkumarreddy00/Portfolio)
 
-## Technology
+</div>
 
-**Languages**  
-Python · C · Java · JavaScript · HTML · CSS
+## About Me
 
-**Currently Exploring**  
-Artificial Intelligence · Machine Learning · Multi-Agent Systems · React · FastAPI
+I am a software developer focused on building accessible web experiences and strengthening my engineering fundamentals. My interests span artificial intelligence, machine learning, multi-agent systems, and practical application development.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+- Developing responsive web applications
+- Exploring AI/ML concepts and multi-agent architectures
+- Improving problem-solving through Python, C, and Java
+- Open to collaboration on meaningful software projects
 
-## Featured Projects
+## Technical Skills
 
-- [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) — A cinematic, multi-agent AI website builder developed with React, TypeScript, FastAPI, and Gemini API.
-- [**Portfolio**](https://github.com/arunkumarreddy00/Portfolio) — A personal portfolio website built with HTML, CSS, and JavaScript.
-- [**Python Level 1 Tasks**](https://github.com/arunkumarreddy00/Python-Level-1-Tasks) — Foundational Python programming exercises and implementations.
-- [**Python Development Level 2 Tasks**](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks) — Intermediate Python development tasks and solutions.
-
-## GitHub Activity
+### Languages
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&show_icons=true&theme=transparent&hide_border=true" alt="Arun Kumar Reddy's GitHub statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&layout=compact&theme=transparent&hide_border=true" alt="Top programming languages" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
 </p>
 
-## Connect
+### Frameworks and Interests
 
-I am open to learning opportunities, collaborative projects, and building practical software solutions.
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Artificial_Intelligence-4B5563?style=for-the-badge" alt="Artificial Intelligence" />
+  <img src="https://img.shields.io/badge/Machine_Learning-5B21B6?style=for-the-badge" alt="Machine Learning" />
+  <img src="https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=for-the-badge" alt="Multi-Agent Systems" />
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-arunkumarreddy00-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/arunkumarreddy00)
+## Featured Work
+
+| Project | Description |
+| --- | --- |
+| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | Cinematic multi-agent AI website builder using React, TypeScript, FastAPI, and Gemini API. |
+| [**Portfolio**](https://github.com/arunkumarreddy00/Portfolio) | Personal portfolio website built with HTML, CSS, and JavaScript. |
+| [**Python Level 1 Tasks**](https://github.com/arunkumarreddy00/Python-Level-1-Tasks) | Foundational Python exercises and implementations. |
+| [**Python Development Level 2 Tasks**](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks) | Intermediate Python development tasks and solutions. |
+
+## GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&layout=compact&theme=transparent&hide_border=true" alt="Top programming languages" />
+
+</div>
+
+## Current Focus
+
+```text
+AI and Machine Learning       ████████░░  80%
+Web Development               ███████░░░  70%
+Python and Core Programming   █████████░  90%
+```
+
+<div align="center">
+
+**Open to learning opportunities, collaborative projects, and building practical software solutions.**
+
+<a href="https://github.com/arunkumarreddy00">
+  <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
+</a>
+
+</div>
