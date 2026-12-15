@@ -4,7 +4,7 @@
 
 **Software Developer** · **AI/ML Enthusiast** · **Problem Solver**
 
-Masti se code likhta hoon, soch samajh ke systems banata hoon—simple ideas ko reliable apps mein badalna hi mera scene hai.
+I enjoy building thoughtful software systems and turning simple ideas into reliable, user-focused applications.
 
 [![GitHub](https://img.shields.io/badge/GitHub-arunkumarreddy00-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arunkumarreddy00)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Portfolio-2F74C0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/arunkumarreddy00/Portfolio)
@@ -13,12 +13,12 @@ Masti se code likhta hoon, soch samajh ke systems banata hoon—simple ideas ko 
 
 ## About Me
 
-Namaste! 👋 Main ek software developer hoon jo accessible web experiences banata hoon aur engineering ke fundamentals par daily thoda aur strong grip karta hoon. AI, machine learning, multi-agent systems aur practical application development—ye sab mein naturally curiosity rehti hai.
+Hello! I am a software developer focused on creating accessible web experiences and continuously strengthening my engineering fundamentals. I am particularly interested in artificial intelligence, machine learning, multi-agent systems, and practical application development.
 
-- Responsive web apps banana, with smooth UX and clean code
-- AI/ML concepts aur multi-agent architectures ko experiment aur learn karna
-- Python, C aur Java ke saath problem-solving sharpen karna
-- Meaningful software projects ke liye collaboration ko always open hoon
+- Building responsive web applications with smooth user experiences and maintainable code
+- Exploring AI/ML concepts and multi-agent architectures
+- Strengthening problem-solving skills with Python, C, and Java
+- Collaborating on meaningful and impactful software projects
 
 ## Technical Skills
 
@@ -47,10 +47,10 @@ Namaste! 👋 Main ek software developer hoon jo accessible web experiences bana
 
 | Project | Description |
 | --- | --- |
-| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | Ek cinematic multi-agent AI website builder—React, TypeScript, FastAPI aur Gemini API ka full-on combo. |
-| [**Portfolio**](https://github.com/arunkumarreddy00/Portfolio) | Apna personal portfolio, HTML, CSS aur JavaScript se banaya—simple, fast aur ekdum apna style. |
-| [**Python Level 1 Tasks**](https://github.com/arunkumarreddy00/Python-Level-1-Tasks) | Python ke foundational exercises aur implementations—basics ko pakka karne ka solid groundwork. |
-| [**Python Development Level 2 Tasks**](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks) | Intermediate Python tasks aur solutions—thoda aur serious development practice. |
+| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | A cinematic multi-agent AI website builder developed with React, TypeScript, FastAPI, and the Gemini API. |
+| [**Portfolio**](https://github.com/arunkumarreddy00/Portfolio) | A personal portfolio website built with HTML, CSS, and JavaScript, designed for clarity and performance. |
+| [**Python Level 1 Tasks**](https://github.com/arunkumarreddy00/Python-Level-1-Tasks) | Foundational Python exercises and implementations covering core programming concepts. |
+| [**Python Development Level 2 Tasks**](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks) | Intermediate Python tasks and solutions for continued development practice. |
 
 ## GitHub Analytics
 
@@ -71,7 +71,7 @@ Python and Core Programming   █████████░  90%
 
 <div align="center">
 
-**Learning ke naye mauke, acchi collaborations, aur practical software solutions banane ke liye always ready!**
+**Open to learning opportunities, meaningful collaborations, and building practical software solutions.**
 
 <a href="https://github.com/arunkumarreddy00">
   <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
