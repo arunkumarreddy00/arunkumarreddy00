@@ -1,80 +1,86 @@
 <div align="center">
 
-# Arun Kumar Reddy Seelam
+<img src="./assets/ai-portfolio-banner.svg" width="100%" alt="Arun Kumar Reddy Seelam — AI and ML portfolio"/>
 
-**Software Developer** · **AI/ML Enthusiast** · **Problem Solver**
-
-I enjoy building thoughtful software systems and turning simple ideas into reliable, user-focused applications.
-
-[![GitHub](https://img.shields.io/badge/GitHub-arunkumarreddy00-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/arunkumarreddy00)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Portfolio-2F74C0?style=for-the-badge&logo=google-chrome&logoColor=white)](https://github.com/arunkumarreddy00/Portfolio)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-30363D?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00/Portfolio)
 
 </div>
 
-## About Me
+## 01 / About me
 
-Hello! I am a software developer focused on creating accessible web experiences and continuously strengthening my engineering fundamentals. I am particularly interested in artificial intelligence, machine learning, multi-agent systems, and practical application development.
+Software developer with a focus on artificial intelligence, machine learning and practical intelligent systems. I enjoy solving problems with Python and building reliable, user-focused applications.
 
-- Building responsive web applications with smooth user experiences and maintainable code
-- Exploring AI/ML concepts and multi-agent architectures
-- Strengthening problem-solving skills with Python, C, and Java
-- Collaborating on meaningful and impactful software projects
+> Turning ideas into working systems, one experiment at a time.
 
-## Technical Skills
+---
 
-### Languages
+## 02 / Featured AI projects
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-</p>
+| Project | Focus |
+| :--- | :--- |
+| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | Multi-agent AI website builder using Gemini, FastAPI, React and TypeScript |
+| [**MoodReels AI**](https://github.com/arunkumarreddy00/moodreels-ai) | Explore the project repository |
+| [**RecallFlow**](https://github.com/arunkumarreddy00/recallflow) | Explore the project repository |
 
-### Frameworks and Interests
+## 03 / Technical toolkit
 
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-4B5563?style=for-the-badge" alt="Artificial Intelligence" />
-  <img src="https://img.shields.io/badge/Machine_Learning-5B21B6?style=for-the-badge" alt="Machine Learning" />
-  <img src="https://img.shields.io/badge/Multi--Agent_Systems-7C3AED?style=for-the-badge" alt="Multi-Agent Systems" />
-</p>
+**Core programming**
 
-## Featured Work
+![Python](https://img.shields.io/badge/Python-30363D?style=for-the-badge&logo=python)
+![C](https://img.shields.io/badge/C-30363D?style=for-the-badge&logo=c)
+![Java](https://img.shields.io/badge/Java-30363D?style=for-the-badge&logo=openjdk)
+![JavaScript](https://img.shields.io/badge/JavaScript-30363D?style=for-the-badge&logo=javascript)
 
-| Project | Description |
-| --- | --- |
-| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | A cinematic multi-agent AI website builder developed with React, TypeScript, FastAPI, and the Gemini API. |
-| [**Portfolio**](https://github.com/arunkumarreddy00/Portfolio) | A personal portfolio website built with HTML, CSS, and JavaScript, designed for clarity and performance. |
-| [**Python Level 1 Tasks**](https://github.com/arunkumarreddy00/Python-Level-1-Tasks) | Foundational Python exercises and implementations covering core programming concepts. |
-| [**Python Development Level 2 Tasks**](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks) | Intermediate Python tasks and solutions for continued development practice. |
+**Application development**
 
-## GitHub Analytics
+![FastAPI](https://img.shields.io/badge/FastAPI-30363D?style=for-the-badge&logo=fastapi)
+![React](https://img.shields.io/badge/React-30363D?style=for-the-badge&logo=react)
+![HTML](https://img.shields.io/badge/HTML-30363D?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-30363D?style=for-the-badge&logo=css)
+
+**AI research and learning interests**
+
+Machine Learning · Deep Learning · Generative AI · RAG · LLMs · Multi-Agent Systems · Computer Vision · MLOps
+
+---
+
+## 04 / AI engineering lab
+
+| Research direction | What I aim to build |
+| :--- | :--- |
+| Retrieval & generation | Grounded document assistants with citations |
+| Applied machine learning | Predictive models with reproducible evaluation |
+| Intelligent agents | Tool-using assistants and multi-agent workflows |
+| Deep learning | Vision and generative models |
+| MLOps | Reliable testing and model monitoring |
+
+New experiments will be documented with setup instructions, limitations and evaluation results. AI-assisted work will be identified transparently.
+
+## 05 / GitHub activity
 
 <div align="center">
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository language distribution"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&layout=compact&theme=transparent&hide_border=true" alt="Top programming languages" />
-
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumarreddy00&amp;theme=github-compact&amp;hide_border=true" alt="Contribution activity graph"/>
 </div>
 
-## Current Focus
+<details>
+<summary><b>Additional development work</b></summary>
 
-```text
-AI and Machine Learning       ████████░░  80%
-Web Development               ███████░░░  70%
-Python and Core Programming   █████████░  90%
-```
+- [Personal portfolio](https://github.com/arunkumarreddy00/Portfolio)
+- [Python Level 1](https://github.com/arunkumarreddy00/Python-Level-1-Tasks)
+- [Python Development Level 2](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks)
+
+</details>
+
+---
 
 <div align="center">
 
-**Open to learning opportunities, meaningful collaborations, and building practical software solutions.**
+**Open to AI/ML opportunities, learning and meaningful collaborations.**
 
-<a href="https://github.com/arunkumarreddy00">
-  <img src="https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="Follow on GitHub" />
-</a>
+[Explore my repositories](https://github.com/arunkumarreddy00?tab=repositories)
 
 </div>
