@@ -18,6 +18,10 @@
 
 ---
 
+<div align="center">
+<img src="./assets/neural-flow.svg" width="100%" alt="Animated neural network signals"/>
+</div>
+
 ## About me
 
 <table><tr><td width="65%">
@@ -112,6 +116,10 @@ AI-assisted experiments will be labeled transparently, with documented limitatio
 ---
 
 ## GitHub activity
+
+<div align="center">
+<img src="https://streak-stats.demolab.com?user=arunkumarreddy00&amp;theme=transparent&amp;hide_border=true" alt="GitHub contribution streak"/>
+</div>
 
 <div align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics"/>
