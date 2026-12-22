@@ -1,29 +1,83 @@
 <div align="center">
 
-<img src="./assets/ai-portfolio-banner.svg" width="100%" alt="Arun Kumar Reddy Seelam — AI and ML portfolio"/>
+<img src="./assets/ai-portfolio-banner.svg" width="100%" alt="AI and ML portfolio banner"/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-30363D?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00/Portfolio)
+<img src="https://avatars.githubusercontent.com/u/178547832?v=4" width="116" alt="GitHub profile photo"/>
+
+# Seelam Arun Kumar Reddy
+
+**AI / ML • Python • Intelligent Systems**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;pause=1500&amp;color=8B949E&amp;center=true&amp;vCenter=true&amp;width=440&amp;lines=Building+intelligent+systems;Exploring+Machine+Learning;Learning+Generative+AI" alt="Animated introduction"/>
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-24292f?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00/Portfolio)
+[![Repositories](https://img.shields.io/badge/PROJECTS-24292f?style=for-the-badge&logo=github)](https://github.com/arunkumarreddy00?tab=repositories)
+![Profile views](https://komarev.com/ghpvc/?username=arunkumarreddy00&style=for-the-badge&color=343d48)
 
 </div>
 
-## 01 / About me
+---
 
-Software developer with a focus on artificial intelligence, machine learning and practical intelligent systems. I enjoy solving problems with Python and building reliable, user-focused applications.
+## About me
 
-> Turning ideas into working systems, one experiment at a time.
+<table><tr><td width="65%">
+
+I am a software developer interested in AI and machine learning, building practical applications and strengthening my engineering fundamentals.
+
+My focus is on intelligent systems that solve real problems, with clear documentation, reproducible experiments and thoughtful interfaces.
+
+**Open to AI/ML roles and meaningful collaborations.**
+
+</td><td width="35%">
+
+**CURRENT FOCUS**
+
+- Applied Machine Learning
+- Generative AI & RAG
+- Intelligent Agents
+- Python Engineering
+
+</td></tr></table>
+
+## Selected projects
+
+<table><tr><td width="50%">
+
+### [Avengers AI Agent](https://github.com/arunkumarreddy00/avengers-ai-agent1)
+Multi-agent AI website builder.
+
+`Gemini` `FastAPI` `React`
+
+[Explore repository →](https://github.com/arunkumarreddy00/avengers-ai-agent1)
+
+</td><td width="50%">
+
+### [MoodReels AI](https://github.com/arunkumarreddy00/moodreels-ai)
+AI project repository.
+
+[Explore repository →](https://github.com/arunkumarreddy00/moodreels-ai)
+
+</td></tr><tr><td>
+
+### [RecallFlow](https://github.com/arunkumarreddy00/recallflow)
+Project repository.
+
+[Explore repository →](https://github.com/arunkumarreddy00/recallflow)
+
+</td><td>
+
+### [Developer Portfolio](https://github.com/arunkumarreddy00/Portfolio)
+Personal portfolio website.
+
+`HTML` `CSS` `JavaScript`
+
+[Explore repository →](https://github.com/arunkumarreddy00/Portfolio)
+
+</td></tr></table>
 
 ---
 
-## 02 / Featured AI projects
-
-| Project | Focus |
-| :--- | :--- |
-| [**Avengers AI Agent**](https://github.com/arunkumarreddy00/avengers-ai-agent1) | Multi-agent AI website builder using Gemini, FastAPI, React and TypeScript |
-| [**MoodReels AI**](https://github.com/arunkumarreddy00/moodreels-ai) | Explore the project repository |
-| [**RecallFlow**](https://github.com/arunkumarreddy00/recallflow) | Explore the project repository |
-
-## 03 / Technical toolkit
+## Technical toolkit
 
 **Core programming**
 
@@ -43,35 +97,32 @@ Software developer with a focus on artificial intelligence, machine learning and
 
 Machine Learning · Deep Learning · Generative AI · RAG · LLMs · Multi-Agent Systems · Computer Vision · MLOps
 
+## AI engineering roadmap
+
+| Area | Project direction |
+| :--- | :--- |
+| Machine learning | Predictive modeling and evaluation |
+| Generative AI | Document assistants and grounded answers |
+| Deep learning | Vision and generative models |
+| AI agents | Multi-agent workflows |
+| MLOps | Testing, reproducibility and monitoring |
+
+AI-assisted experiments will be labeled transparently, with documented limitations and evaluation results.
+
 ---
 
-## 04 / AI engineering lab
-
-| Research direction | What I aim to build |
-| :--- | :--- |
-| Retrieval & generation | Grounded document assistants with citations |
-| Applied machine learning | Predictive models with reproducible evaluation |
-| Intelligent agents | Tool-using assistants and multi-agent workflows |
-| Deep learning | Vision and generative models |
-| MLOps | Reliable testing and model monitoring |
-
-New experiments will be documented with setup instructions, limitations and evaluation results. AI-assisted work will be identified transparently.
-
-## 05 / GitHub activity
+## GitHub activity
 
 <div align="center">
 <img width="48%" src="https://github-readme-stats.vercel.app/api?username=arunkumarreddy00&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics"/>
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository language distribution"/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumarreddy00&amp;theme=github-compact&amp;hide_border=true" alt="Contribution activity graph"/>
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arunkumarreddy00&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository languages"/>
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=arunkumarreddy00&amp;theme=github-compact&amp;hide_border=true" alt="Contribution graph"/>
 </div>
 
-<details>
-<summary><b>Additional development work</b></summary>
+<details><summary>More programming work</summary>
 
-- [Personal portfolio](https://github.com/arunkumarreddy00/Portfolio)
 - [Python Level 1](https://github.com/arunkumarreddy00/Python-Level-1-Tasks)
-- [Python Development Level 2](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks)
+- [Python Level 2](https://github.com/arunkumarreddy00/Python-Development-Level-2-Tasks)
 
 </details>
 
@@ -79,8 +130,8 @@ New experiments will be documented with setup instructions, limitations and eval
 
 <div align="center">
 
-**Open to AI/ML opportunities, learning and meaningful collaborations.**
+**Learn continuously. Build thoughtfully. Solve real problems.**
 
-[Explore my repositories](https://github.com/arunkumarreddy00?tab=repositories)
+[Follow my work on GitHub](https://github.com/arunkumarreddy00)
 
 </div>
